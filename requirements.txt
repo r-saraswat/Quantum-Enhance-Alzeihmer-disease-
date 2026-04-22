@@ -1,0 +1,46 @@
+# Quantum-XAI Alzheimer's Disease Detection System
+# Requirements for Apple Silicon M4 Optimization
+
+# Core ML/DL Frameworks (M4 Metal Acceleration)
+tensorflow-macos>=2.15.0
+tensorflow-metal>=1.1.0
+
+# Quantum Computing
+qiskit>=1.0.0
+qiskit-machine-learning>=0.7.0
+qiskit-aer>=0.14.0
+
+# Neuroimaging
+nibabel>=5.2.0
+nilearn>=0.10.0
+SimpleITK>=2.3.0
+
+# Data Science
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Explainable AI
+shap>=0.44.0
+lime>=0.2.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.28.0
+ipywidgets>=8.1.0
+
+# Image Processing
+Pillow>=10.2.0
+opencv-python>=4.9.0
+
+# PDF Processing (for research paper analysis)
+PyPDF2>=3.0.0
+
+# Progress bars
+tqdm>=4.66.0

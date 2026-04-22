@@ -1,0 +1,26 @@
+# Windows requirements for Quantum-XAI Alzheimer's Disease Detection System
+# (replaces tensorflow-macos/tensorflow-metal with tensorflow)
+
+tensorflow>=2.15.0
+qiskit>=1.0.0
+qiskit-machine-learning>=0.7.0
+qiskit-aer>=0.14.0
+nibabel>=5.2.0
+nilearn>=0.10.0
+SimpleITK>=2.3.0
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+shap>=0.44.0
+lime>=0.2.0
+ipykernel>=6.28.0
+# Avoid JupyterLab on Windows to prevent long-path install failures.
+notebook<7
+Pillow>=10.2.0
+opencv-python>=4.9.0
+PyPDF2>=3.0.0
+tqdm>=4.66.0
